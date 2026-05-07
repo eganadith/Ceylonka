@@ -1,0 +1,185 @@
+{
+  "title": "Restora - Restaurant & Cafe",
+  "templates": [
+    {
+      "name": "Global Kit Styles",
+      "slug": "global",
+      "source": "templates/global.json",
+      "type": "section",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com",
+      "screenshot": "screenshots/global-kit-styles.jpg"
+    },
+    {
+      "name": "Book Form",
+      "slug": "book-form",
+      "source": "templates/book-form.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/book-form/",
+      "screenshot": "screenshots/book-form.png"
+    },
+    {
+      "name": "Footer",
+      "slug": "footer",
+      "source": "templates/footer.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/footer/",
+      "screenshot": "screenshots/footer.png"
+    },
+    {
+      "name": "Before Footer",
+      "slug": "before-footer",
+      "source": "templates/before-footer.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/before-footer/",
+      "screenshot": "screenshots/before-footer.png"
+    },
+    {
+      "name": "Header",
+      "slug": "header",
+      "source": "templates/header.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/header/",
+      "screenshot": "screenshots/header.png"
+    },
+    {
+      "name": "Single Post",
+      "slug": "single-post",
+      "source": "templates/single-post.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/single-post/",
+      "screenshot": "screenshots/single-post.png"
+    },
+    {
+      "name": "Home",
+      "slug": "home",
+      "source": "templates/home.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/home/",
+      "screenshot": "screenshots/home.jpg"
+    },
+    {
+      "name": "Error 404",
+      "slug": "error-404",
+      "source": "templates/error-404.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/error-404/",
+      "screenshot": "screenshots/error-404.png"
+    },
+    {
+      "name": "Contact Us",
+      "slug": "contact-us",
+      "source": "templates/contact-us.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/contact-us/",
+      "screenshot": "screenshots/contact-us.png"
+    },
+    {
+      "name": "Contact Form",
+      "slug": "contact-form",
+      "source": "templates/contact-form.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/contact-form/",
+      "screenshot": "screenshots/contact-form.png"
+    },
+    {
+      "name": "Blog",
+      "slug": "blog",
+      "source": "templates/blog.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/blog/",
+      "screenshot": "screenshots/blog.png"
+    },
+    {
+      "name": "FAQ",
+      "slug": "faq",
+      "source": "templates/faq.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/faq/",
+      "screenshot": "screenshots/faq.png"
+    },
+    {
+      "name": "Chef",
+      "slug": "chef",
+      "source": "templates/chef.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/chef/",
+      "screenshot": "screenshots/chef.png"
+    },
+    {
+      "name": "Menu",
+      "slug": "menu",
+      "source": "templates/menu.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/menu/",
+      "screenshot": "screenshots/menu.jpg"
+    },
+    {
+      "name": "Gallery",
+      "slug": "gallery",
+      "source": "templates/gallery.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/gallery/",
+      "screenshot": "screenshots/gallery.png"
+    },
+    {
+      "name": "Testimonials",
+      "slug": "testimonials",
+      "source": "templates/testimonials.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/testimonials/",
+      "screenshot": "screenshots/testimonials.png"
+    },
+    {
+      "name": "Services",
+      "slug": "services",
+      "source": "templates/services.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/services/",
+      "screenshot": "screenshots/services.png"
+    },
+    {
+      "name": "Reservation",
+      "slug": "reservation",
+      "source": "templates/reservation.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/reservation/",
+      "screenshot": "screenshots/reservation.png"
+    },
+    {
+      "name": "About",
+      "slug": "about",
+      "source": "templates/about.json",
+      "type": "page",
+      "category": "page",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/about/",
+      "screenshot": "screenshots/about.jpg"
+    },
+    {
+      "name": "Newsletter Form",
+      "slug": "newsletter-form",
+      "source": "templates/newsletter-form.json",
+      "type": "section",
+      "category": "section",
+      "preview_url": "https://elementorkits-1.nextdin.com/restora/template-kit/newsletter-form/",
+      "screenshot": "screenshots/newsletter-form.png"
+    }
+  ]
+}

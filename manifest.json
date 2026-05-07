@@ -1,0 +1,1811 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Restora - Restaurant & Cafe",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Book Form",
+            "screenshot": "screenshots\/book-form.png",
+            "source": "templates\/book-form.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/book-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.png",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Before Footer",
+            "screenshot": "screenshots\/before-footer.png",
+            "source": "templates\/before-footer.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/before-footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.png",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.png",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Error 404",
+            "screenshot": "screenshots\/error-404.png",
+            "source": "templates\/error-404.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/error-404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.png",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.png",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.png",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.png",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Chef",
+            "screenshot": "screenshots\/chef.png",
+            "source": "templates\/chef.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/chef\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Menu",
+            "screenshot": "screenshots\/menu.jpg",
+            "source": "templates\/menu.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/menu\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.png",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.png",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/testimonials\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.png",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Reservation",
+            "screenshot": "screenshots\/reservation.png",
+            "source": "templates\/reservation.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/reservation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Newsletter Form",
+            "screenshot": "screenshots\/newsletter-form.png",
+            "source": "templates\/newsletter-form.json",
+            "preview_url": "https:\/\/elementorkits-1.nextdin.com\/restora\/template-kit\/newsletter-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Jeg Kit for Elementor",
+            "version": "3.0.1",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.33.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "MetForm",
+            "version": "4.1.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Gum Addon for Elementor",
+            "version": "1.3.15",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.7.0",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.7.7",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logo-2-800x172.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 34039,
+            "dimensions": [
+                2000,
+                429
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/graphic-templates\/fa2fc576-7538-4b11-a670-eaa7f3000f06"
+        },
+        {
+            "filename": "google-logo.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/google-logo-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 53046,
+            "dimensions": [
+                896,
+                896
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/graphics\/1fd3204f-7d78-4067-a472-b3ba46046b07"
+        },
+        {
+            "filename": "logo.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logo-800x172.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 36805,
+            "dimensions": [
+                2000,
+                429
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/graphic-templates\/fa2fc576-7538-4b11-a670-eaa7f3000f06"
+        },
+        {
+            "filename": "bicycle-at-counter-in-restaurant-2026-03-25-02-29-45-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/bicycle-at-counter-in-restaurant-2026-03-25-02-29-45-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 183540,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/527b036d-40d4-41d7-821b-dffb2f7a63f6"
+        },
+        {
+            "filename": "young-asian-couple-traveler-tourists-eating-thai-s-2026-01-07-02-20-05-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/young-asian-couple-traveler-tourists-eating-thai-s-2026-01-07-02-20-05-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 160280,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/e6555e92-cfbc-4f44-a17a-a67edcd55275"
+        },
+        {
+            "filename": "instant-noodles-with-grilled-beef-meat-in-black-bo-2026-01-06-09-17-11-utc.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/instant-noodles-with-grilled-beef-meat-in-black-bo-2026-01-06-09-17-11-utc.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 220593,
+            "dimensions": [
+                800,
+                814
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/6d3d8ebf-a9d6-4d36-9ad1-b5224f4370d8"
+        },
+        {
+            "filename": "cropped-view-of-people-eating-delicious-food-durin-2026-03-12-23-49-19-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/cropped-view-of-people-eating-delicious-food-durin-2026-03-12-23-49-19-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 246030,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/5fbca433-7bfa-4888-9d8b-e6c9e06889ce"
+        },
+        {
+            "filename": "plate-1.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 113162,
+            "dimensions": [
+                480,
+                480
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/2792967a-7b2c-4d5f-9a52-6bf173aae340"
+        },
+        {
+            "filename": "plate-2.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 97132,
+            "dimensions": [
+                417,
+                417
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/e67db063-cbc7-44d2-8b4e-ce3046caf4bd"
+        },
+        {
+            "filename": "plate-3.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 97544,
+            "dimensions": [
+                422,
+                422
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/4cc4b75e-a318-4a1e-a295-4943574af6ac"
+        },
+        {
+            "filename": "plate-4.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 93705,
+            "dimensions": [
+                473,
+                386
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/0d7ecb35-3501-40ed-929c-a3ea5118c306"
+        },
+        {
+            "filename": "plate-5.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-5.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 95663,
+            "dimensions": [
+                479,
+                479
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/d73c01d5-4934-4bd9-9227-ce2c69d16236"
+        },
+        {
+            "filename": "plate-6.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/plate-6.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 89532,
+            "dimensions": [
+                435,
+                435
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/70e1f1b0-fe0d-427e-92f7-c58c54e9a410"
+        },
+        {
+            "filename": "many-different-thai-food-dishes-on-table-in-modern-2026-01-11-10-34-26-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/many-different-thai-food-dishes-on-table-in-modern-2026-01-11-10-34-26-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 220350,
+            "dimensions": [
+                1000,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/259fa24d-5504-417a-af47-f03dcfd1113a"
+        },
+        {
+            "filename": "fresh-healthy-food-photography-for-menu-and-market-2026-03-05-11-52-32-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/fresh-healthy-food-photography-for-menu-and-market-2026-03-05-11-52-32-utc-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 193155,
+            "dimensions": [
+                1200,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/97ec371c-014a-473d-bf04-7e74ecfa1379"
+        },
+        {
+            "filename": "empty-autumn-beige-cream-room-studio-with-shadow-f-2026-01-09-00-24-26-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/empty-autumn-beige-cream-room-studio-with-shadow-f-2026-01-09-00-24-26-utc-800x570.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 103606,
+            "dimensions": [
+                2000,
+                1426
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/67f4ceea-e165-4b64-a81d-2c61d04fdeb7"
+        },
+        {
+            "filename": "instant-noodles-2026-01-07-07-12-29-utc.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/instant-noodles-2026-01-07-07-12-29-utc.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 191094,
+            "dimensions": [
+                800,
+                689
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/294126d5-0cbe-43c2-80de-8bcc33a6b7f7"
+        },
+        {
+            "filename": "homemade-vegan-poke-bowl-top-view-2026-01-09-06-31-19-utc-1-1.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/homemade-vegan-poke-bowl-top-view-2026-01-09-06-31-19-utc-1-1-800x679.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 217661,
+            "dimensions": [
+                1000,
+                849
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/79ec0b35-2490-4df6-84ed-c1e37bcbfc78"
+        },
+        {
+            "filename": "asian-noodle-soup-ramen-with-prawn-shrimp-vegeta-2026-01-05-23-38-28-utc-1-1.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/asian-noodle-soup-ramen-with-prawn-shrimp-vegeta-2026-01-05-23-38-28-utc-1-1-800x688.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 200718,
+            "dimensions": [
+                1000,
+                860
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/73655c41-41ee-4ef8-ade1-d5f025998b38"
+        },
+        {
+            "filename": "delicious-shrimp-stir-fry-with-vegetables-and-rice-2026-01-09-00-13-11-utc25201-1.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/delicious-shrimp-stir-fry-with-vegetables-and-rice-2026-01-09-00-13-11-utc25201-1-800x682.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 239810,
+            "dimensions": [
+                1000,
+                852
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/27010f4c-3791-4089-8f65-b26592e8a184"
+        },
+        {
+            "filename": "cook-garnishing-dish-with-greens-2026-01-07-07-07-45-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/cook-garnishing-dish-with-greens-2026-01-07-07-07-45-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 140681,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/50eabe73-7d5e-45e9-9e05-93fabea9a38f"
+        },
+        {
+            "filename": "porch-with-a-dining-area-2026-01-09-09-28-15-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/porch-with-a-dining-area-2026-01-09-09-28-15-utc-800x1202.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 204630,
+            "dimensions": [
+                1200,
+                1803
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/2478df28-9959-4bba-bba5-0861dff08558"
+        },
+        {
+            "filename": "mature-chef-preparing-food-in-the-kitchen-in-a-res-2026-03-16-03-27-30-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/mature-chef-preparing-food-in-the-kitchen-in-a-res-2026-03-16-03-27-30-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 249555,
+            "dimensions": [
+                2000,
+                3000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/4c3e7503-cf7e-4b86-9bde-b2c9a25b6b7a"
+        },
+        {
+            "filename": "japanese-man-giving-a-speech-2026-01-08-23-49-33-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/japanese-man-giving-a-speech-2026-01-08-23-49-33-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 124025,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/9897d876-2cc2-48d4-9cce-6dc418ddd8d4"
+        },
+        {
+            "filename": "logo-3.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logo-3-800x172.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 42797,
+            "dimensions": [
+                2000,
+                429
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/graphic-templates\/fa2fc576-7538-4b11-a670-eaa7f3000f06"
+        },
+        {
+            "filename": "6.collage-of-happy-multiracial-people-faces-on-gray-2026-01-08-23-13-58-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/6.collage-of-happy-multiracial-people-faces-on-gray-2026-01-08-23-13-58-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 52223,
+            "dimensions": [
+                498,
+                498
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "2.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/2.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 36874,
+            "dimensions": [
+                495,
+                495
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "1.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/1.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 42260,
+            "dimensions": [
+                495,
+                495
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "5.collage-of-happy-multiracial-people-faces-on-gray-2026-01-08-23-13-58-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/5.collage-of-happy-multiracial-people-faces-on-gray-2026-01-08-23-13-58-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 45368,
+            "dimensions": [
+                496,
+                496
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "3.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/3.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 52101,
+            "dimensions": [
+                495,
+                495
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "4.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/4.collage-of-happy-multiracial-people-faces-on-gray-2025-03-18-18-10-13-utc-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 51868,
+            "dimensions": [
+                496,
+                496
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-UBNG9AE"
+        },
+        {
+            "filename": "businesswoman-having-a-lunch-break-at-the-office-2026-01-08-08-09-38-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/businesswoman-having-a-lunch-break-at-the-office-2026-01-08-08-09-38-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                }
+            ],
+            "filesize": 166753,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/9103b8b3-3121-49bb-85ff-2295a5014564"
+        },
+        {
+            "filename": "beautiful-table-setting-in-anticipation-of-guests-2026-03-20-05-55-25-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/beautiful-table-setting-in-anticipation-of-guests-2026-03-20-05-55-25-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                }
+            ],
+            "filesize": 218960,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/d5154d4b-f636-4e31-a25b-f29f07e9fb9e"
+        },
+        {
+            "filename": "clip-paper.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/clip-paper.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                }
+            ],
+            "filesize": 111659,
+            "dimensions": [
+                500,
+                653
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/67750341-61a1-4a59-8fbb-9ef3cc144727"
+        },
+        {
+            "filename": "top-view-laptop-computer-notebook-and-coffee-cup-2026-03-16-00-36-47-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/top-view-laptop-computer-notebook-and-coffee-cup-2026-03-16-00-36-47-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                }
+            ],
+            "filesize": 207172,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/90739c6c-bdda-4ed3-9632-6644ecb7d006"
+        },
+        {
+            "filename": "served-table-with-empty-wineglasses-and-plates-for-2026-03-13-01-20-06-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/served-table-with-empty-wineglasses-and-plates-for-2026-03-13-01-20-06-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 108943,
+            "dimensions": [
+                2000,
+                1335
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/e175212d-82d7-4f42-84ac-fb8a0fc7ae9e"
+        },
+        {
+            "filename": "corner-of-modern-luxurious-restaurant-with-wooden-2026-03-09-02-59-55-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/corner-of-modern-luxurious-restaurant-with-wooden-2026-03-09-02-59-55-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 207968,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/249b7f66-cd39-42a4-b1be-81b72b6f1a7a"
+        },
+        {
+            "filename": "cozy-interior-of-summer-cafe-sheltered-tables-wi-2026-03-19-03-18-58-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/cozy-interior-of-summer-cafe-sheltered-tables-wi-2026-03-19-03-18-58-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 141603,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/1cd84de9-5aa9-438a-93f3-c7eda1db9486"
+        },
+        {
+            "filename": "chef-performing-flambe-technique-in-a-bustling-res-2026-03-25-05-24-44-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-performing-flambe-technique-in-a-bustling-res-2026-03-25-05-24-44-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 146325,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/5291b74a-82f2-4b5e-8c12-aa448b8e2a3b"
+        },
+        {
+            "filename": "a-portrait-of-a-caucasian-male-chef-in-a-commercia-2026-01-09-09-16-41-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/a-portrait-of-a-caucasian-male-chef-in-a-commercia-2026-01-09-09-16-41-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 199746,
+            "dimensions": [
+                2000,
+                3000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/b328a832-546a-4f7d-b175-c260d7d23773"
+        },
+        {
+            "filename": "chef-9.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-9.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 134313,
+            "dimensions": [
+                512,
+                766
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/a66d78dd-9ce2-419a-bc8e-baba86e602a7"
+        },
+        {
+            "filename": "chef-8.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-8.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 115599,
+            "dimensions": [
+                512,
+                679
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/c319c0fd-0889-4ce8-9bdb-ea51e62e7e3e"
+        },
+        {
+            "filename": "chef-2.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-2.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 146389,
+            "dimensions": [
+                512,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/4280f9f1-7653-45d0-bf9a-baf1a2d1b149"
+        },
+        {
+            "filename": "chef-7.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-7.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 123385,
+            "dimensions": [
+                512,
+                688
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/3663b79f-2d48-4df0-b380-ad2005393280"
+        },
+        {
+            "filename": "chef-6.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-6.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 155267,
+            "dimensions": [
+                512,
+                760
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/d43ad41c-77f4-4b96-8368-b54f34acb6dd"
+        },
+        {
+            "filename": "chef-5.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-5.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 166372,
+            "dimensions": [
+                512,
+                790
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/57346f32-7228-49a3-83a7-ef4edad49de8"
+        },
+        {
+            "filename": "chef-4.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-4.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 171872,
+            "dimensions": [
+                512,
+                889
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/bf03b856-24ef-46da-8769-f5a06d493b6f"
+        },
+        {
+            "filename": "chef-3.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-3.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 110676,
+            "dimensions": [
+                512,
+                638
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/a3e03f7d-128a-4912-b892-49ec78f698f0"
+        },
+        {
+            "filename": "chef-1.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-1.png",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 167845,
+            "dimensions": [
+                512,
+                915
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/e8a8a418-963f-4856-a220-39093284a1a4"
+        },
+        {
+            "filename": "a-top-view-of-bowls-of-cooked-pasta-with-salads-an-2026-01-11-10-11-10-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/a-top-view-of-bowls-of-cooked-pasta-with-salads-an-2026-01-11-10-11-10-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 240028,
+            "dimensions": [
+                2000,
+                1334
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/fdd5067f-4e81-45cb-81af-e98d91113b74"
+        },
+        {
+            "filename": "person-enjoying-gourmet-meal-with-red-wine-in-rest-2026-03-05-11-37-31-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/person-enjoying-gourmet-meal-with-red-wine-in-rest-2026-03-05-11-37-31-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 157224,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/2f2db5ec-0a01-4367-bfa4-4206305389c1"
+        },
+        {
+            "filename": "taiwanese-cuisine-with-lobster-dish-in-restaurant-2026-03-24-15-35-21-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/taiwanese-cuisine-with-lobster-dish-in-restaurant-2026-03-24-15-35-21-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 173816,
+            "dimensions": [
+                2000,
+                1334
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/2f27312c-36c3-492c-9644-685deb951dab"
+        },
+        {
+            "filename": "side-view-traditional-azerbaijani-food-boiled-gurz-2026-03-09-08-57-44-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/side-view-traditional-azerbaijani-food-boiled-gurz-2026-03-09-08-57-44-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 227017,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/3c617734-05ed-4f22-85c5-1d7e2cd6219f"
+        },
+        {
+            "filename": "close-up-of-waiter-serving-food-in-a-restaurant-2026-01-11-08-56-01-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/close-up-of-waiter-serving-food-in-a-restaurant-2026-01-11-08-56-01-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 217175,
+            "dimensions": [
+                2000,
+                3000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/2ed16d93-c1f9-42bd-9c88-6fe6d39bfbd2"
+        },
+        {
+            "filename": "close-up-of-arab-woman-eating-during-family-meal-a-2026-03-16-03-29-19-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/close-up-of-arab-woman-eating-during-family-meal-a-2026-03-16-03-29-19-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 117416,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/6becf8f8-71d7-47e4-8c49-d03eb664ac90"
+        },
+        {
+            "filename": "chef-in-the-restaurant-2026-01-09-00-02-08-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/chef-in-the-restaurant-2026-01-09-00-02-08-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 133568,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/48c5dd48-a553-451d-a877-ca47d5277be2"
+        },
+        {
+            "filename": "close-up-of-businesswoman-having-lunch-in-a-restau-2026-03-25-22-41-59-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/close-up-of-businesswoman-having-lunch-in-a-restau-2026-03-25-22-41-59-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 179416,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/4bdc8eec-d221-4aa1-b371-603fd3aac32a"
+        },
+        {
+            "filename": "tasty-shrimp-in-tempura-2026-01-08-06-00-51-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/tasty-shrimp-in-tempura-2026-01-08-06-00-51-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 239276,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/3620db71-af43-4a64-b46a-f8184722f284"
+        },
+        {
+            "filename": "dark-google.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/dark-google.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 10787,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/graphics\/1fd3204f-7d78-4067-a472-b3ba46046b07"
+        },
+        {
+            "filename": "logoipsum-424.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logoipsum-424.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 32084,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-419.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logoipsum-419.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 39323,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-415.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logoipsum-415.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 20240,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-407.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logoipsum-407.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 14371,
+            "dimensions": [
+                400,
+                326
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-392.png",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/logoipsum-392.png",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 27032,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "guest-ordering-food-in-restaurant-2026-03-19-23-34-57-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/guest-ordering-food-in-restaurant-2026-03-19-23-34-57-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 124496,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/046d99ca-45f5-4cad-8082-78e536e247f9"
+        },
+        {
+            "filename": "table-settings-in-the-dining-room-at-at-boutique-h-2026-03-25-01-04-05-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/table-settings-in-the-dining-room-at-at-boutique-h-2026-03-25-01-04-05-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                }
+            ],
+            "filesize": 148908,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/cb903f2d-d4fa-4e4e-93e1-532fc6e8a73a"
+        },
+        {
+            "filename": "interior-of-an-exclusive-restaurant-with-light-fro-2026-03-24-15-01-18-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/interior-of-an-exclusive-restaurant-with-light-fro-2026-03-24-15-01-18-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 240271,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/f21fed81-56b2-42ee-9166-4591db8e2b0d"
+        },
+        {
+            "filename": "turkish-kebab-2026-01-07-23-43-13-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/turkish-kebab-2026-01-07-23-43-13-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 205315,
+            "dimensions": [
+                2000,
+                3000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/67c6e36f-7afa-4d75-9a92-a102c85904e7"
+        },
+        {
+            "filename": "cropped-view-of-businessman-eating-at-table-with-n-2026-01-06-00-17-51-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/cropped-view-of-businessman-eating-at-table-with-n-2026-01-06-00-17-51-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 166272,
+            "dimensions": [
+                2000,
+                1335
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/f38d2ceb-d888-48a2-a6c1-4396e829a0d0"
+        },
+        {
+            "filename": "professional-chefs-working-in-commercial-kitchen-2026-03-26-11-49-30-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/professional-chefs-working-in-commercial-kitchen-2026-03-26-11-49-30-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 176393,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/5ea4f1b0-f506-4740-a0d0-71f456255885"
+        },
+        {
+            "filename": "beautiful-terrace-during-summer-2026-03-24-04-58-15-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/beautiful-terrace-during-summer-2026-03-24-04-58-15-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 181014,
+            "dimensions": [
+                1500,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/c84c05ce-b445-43c9-ab95-9ef7ed90d46d"
+        },
+        {
+            "filename": "interior-of-modern-restaurant-and-bar-with-wooden-2026-01-05-22-41-19-utc.jpeg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/interior-of-modern-restaurant-and-bar-with-wooden-2026-01-05-22-41-19-utc-800x534.jpeg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 185785,
+            "dimensions": [
+                1500,
+                1001
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/8b4029b9-9177-4117-84a1-f045f81bf372"
+        },
+        {
+            "filename": "glasses-and-plates-on-long-table-in-restaurant-for-2026-03-23-23-00-32-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/glasses-and-plates-on-long-table-in-restaurant-for-2026-03-23-23-00-32-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 177928,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/4d5b314e-1bd7-47ad-af16-8fc6af462446"
+        },
+        {
+            "filename": "two-chefs-standing-in-a-restaurant-kitchen-platin-2026-01-09-09-57-18-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/two-chefs-standing-in-a-restaurant-kitchen-platin-2026-01-09-09-57-18-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 182327,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/adac8f21-31d9-4b06-b7e9-2675ab45e551"
+        },
+        {
+            "filename": "many-wooden-teak-tables-and-chairs-on-brick-patio-2026-03-26-00-08-48-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/many-wooden-teak-tables-and-chairs-on-brick-patio-2026-03-26-00-08-48-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 238901,
+            "dimensions": [
+                1000,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/26f4391b-1dc4-45e9-ac63-38f3cec68e71"
+        },
+        {
+            "filename": "cappuccino-coffee-in-cafe-morning-time-2026-03-13-01-57-21-utc.jpg",
+            "thumbnail_url": "http:\/\/elementorkits-1.nextdin.com\/restora\/wp-content\/uploads\/sites\/16\/2026\/03\/cappuccino-coffee-in-cafe-morning-time-2026-03-13-01-57-21-utc-800x1105.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 189207,
+            "dimensions": [
+                2000,
+                2763
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/workspaces\/71ab4ddb-4421-427f-b5ea-c60579718fd4\/photos\/215aa0c0-b090-470d-8b95-d1b763f6d84d"
+        }
+    ]
+}
